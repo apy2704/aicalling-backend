@@ -10,10 +10,22 @@
   "dependencies": {
     "body-parser": "^2.2.0",
     "compression": "^1.7.5",
-    "cors": "^2.8.5",
-    "dotenv": "^16.5.0",
-    "express": "^5.1.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
     "groq-sdk": "^0.37.0",
-    "openai": "^5.10.1"
-  }
+    "openai": "^5.23.2"
+  },
+  "description": "This is a backend application , which enables a route with the open ai api . It responses from a json data that runs around the machine learning of chatgpt ai , every output is from the jsonn data only .",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kharetanishk/tanishk-aicalling-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kharetanishk/tanishk-aicalling-backend/issues"
+  },
+  "homepage": "https://github.com/kharetanishk/tanishk-aicalling-backend#readme"
 }

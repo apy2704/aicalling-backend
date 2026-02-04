@@ -1,65 +1,77 @@
 export function extractRelevantData(userMessage, portfolioData) {
   const msg = userMessage.toLowerCase();
+
+  // ==============================
+  // HIGH PRIORITY: PROJECT SETUP
+  // ==============================
+  if (
+    msg.includes("how can i make") ||
+    msg.includes("for myself") ||
+    msg.includes("same project") ||
+    msg.includes("use this project") ||
+    msg.includes("run locally") ||
+    msg.includes("clone") ||
+    msg.includes("setup") ||
+    msg.includes("install") ||
+    msg.includes("start project") ||
+    msg.includes("make this")
+  ) {
+    return {
+      setup: {
+        title: "How to run this project for yourself",
+        steps: [
+          "Step 1: Open the sidebar and follow my GitHub profile.",
+          "Step 2: Clone both repositories: ai-calling-frontend and ai-calling-backend.",
+          "Step 3: Open each folder in VS Code and run `npm install` to install dependencies.",
+          "Step 4: Edit `portfolio.json` and replace my portfolio data with your own.",
+          "Step 5: Start backend using `npm start` and frontend using `npm run dev`."
+        ],
+        note: "After completing these steps, your own AI portfolio system will be running locally."
+      }
+    };
+  }
+
+  // ==============================
+  // NORMAL PORTFOLIO EXTRACTION
+  // ==============================
+
   const relevant = {};
-  const addedSections = new Set(); // prevent duplicates
+  const addedSections = new Set();
 
   const keywordToSectionMap = {
-    // Projects
-    project: "projects",
+    // Projects (plural only to avoid collision)
     projects: "projects",
-    portfolio: "projects",
-    app: "projects",
     apps: "projects",
-    application: "projects",
     applications: "projects",
 
     // Skills
     skills: "skills",
     tech: "skills",
-    techs: "skills",
-    techstack: "skills",
-    technologies: "skills",
-    tools: "skills",
-    language: "skills",
-    languages: "skills",
     frontend: "skills",
     backend: "skills",
     database: "skills",
-    databases: "skills",
     stack: "skills",
 
     // Experience
     experience: "experience",
-    work: "experience",
-    worked: "experience",
-    company: "experience",
-    job: "experience",
     internship: "experience",
     intern: "experience",
+    company: "experience",
 
     // Education
     education: "education",
-    educate: "education",
-    studies: "education",
-    study: "education",
     college: "education",
     school: "education",
     degree: "education",
-    qualifications: "education",
 
     // Achievements
-    achievement: "achievements",
     achievements: "achievements",
-    rank: "achievements",
     marks: "achievements",
     score: "achievements",
-    percentage: "achievements",
     board: "achievements",
 
     // Interests
-    interest: "interests",
     interests: "interests",
-    hobby: "interests",
     hobbies: "interests",
     passion: "interests",
 
@@ -67,28 +79,20 @@ export function extractRelevantData(userMessage, portfolioData) {
     contact: "contact",
     email: "contact",
     phone: "contact",
-    number: "contact",
-    location: "contact",
-    address: "contact",
-    github: "contact",
     linkedin: "contact",
-    social: "contact",
+    github: "contact",
 
     // Bio
     bio: "bio",
     about: "bio",
-    yourself: "bio",
-    introduction: "bio",
     introduce: "bio",
     summary: "bio",
     who: "bio",
     name: "bio",
     role: "bio",
-    age: "bio",
-    girlfriend: "girlfriend",
+    age: "bio"
   };
 
-  // Check user message for keywords
   for (const keyword in keywordToSectionMap) {
     if (msg.includes(keyword)) {
       const section = keywordToSectionMap[keyword];
@@ -98,13 +102,7 @@ export function extractRelevantData(userMessage, portfolioData) {
 
         switch (section) {
           case "bio":
-            relevant.bio = {
-              name: portfolioData?.bio?.name,
-              role: portfolioData?.bio?.role,
-              summary: portfolioData?.bio?.summary,
-              age: portfolioData?.bio?.age,
-              hobbies: portfolioData?.bio?.hobbies,
-            };
+            relevant.bio = portfolioData?.bio;
             break;
 
           case "skills":
@@ -112,13 +110,7 @@ export function extractRelevantData(userMessage, portfolioData) {
             break;
 
           case "projects":
-            relevant.projects = (portfolioData?.projects || []).map((p) => ({
-              title: p.title,
-              description: p.description,
-              techStack: p.techStack,
-              features: p.features,
-              challenges: p.challenges,
-            }));
+            relevant.projects = portfolioData?.projects;
             break;
 
           case "experience":
@@ -140,18 +132,19 @@ export function extractRelevantData(userMessage, portfolioData) {
           case "contact":
             relevant.contact = portfolioData?.contact;
             break;
-          case "girlfriend":
-            relevant.girlfriend = portfolioData?.girlfriend;
         }
       }
     }
   }
 
-  // Default fallback → name + role
+  // ==============================
+  // DEFAULT FALLBACK
+  // ==============================
+
   if (Object.keys(relevant).length === 0) {
     relevant.bio = {
       name: portfolioData?.bio?.name,
-      role: portfolioData?.bio?.role,
+      role: portfolioData?.bio?.role
     };
   }
 

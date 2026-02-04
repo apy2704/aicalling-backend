@@ -1,25 +1,23 @@
 {
   "bio": {
-    "name": "Tanishk Khare",
+    "name": "Abhay Pratap Yadav ",
     "age": 21,
-    "role": "Software Developer",
-    "summary": "Passionate software developer skilled in building scalable, real-world applications using modern web technologies. Currently expanding expertise in full-stack development, AI-powered interfaces, and production-grade backend systems.",
+    "role": "prompt engineer",
+    "summary": "Passionate  developer skilled in building scalable, real-world applications using modern web technologies. Currently expanding expertise in full-stack development, AI-powered interfaces, and production-grade backend systems.",
     "hobbies": [
-      "Playing cricket",
+      "Playing fotball",
       "Coding real-world solutions",
       "Exploring AI tools & emerging technologies"
     ]
   },
   "skills": {
     "languages": ["JavaScript", "TypeScript"],
-    "frontend": ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"],
-    "backend": ["Node.js", "Express", "Prisma ORM"],
-    "databases": ["PostgreSQL", "MongoDB", "MySQL"],
-    "tools": ["Git", "REST APIs", "Postman", "VS Code", "Razorpay API"],
+    "frontend": ["React", "Next.js" ,"HTML", "CSS"],
+    "backend": ["Node.js"],
+    "databases": ["MongoDB", "MySQL"],
+    "tools": ["Git", "REST APIs", "VS Code", "Razorpay API"],
     "other": [
-      "JWT Authentication",
-      "Axios",
-      "Server-Side Rendering (SSR)",
+      "AI integration (OpenAI API)",    
       "Full-stack web application architecture"
     ]
   },
@@ -31,8 +29,8 @@
         "React",
         "OpenAI API",
         "Web Speech API",
-        "JavaScript",
-        "Tailwind CSS"
+        "JavaScript"
+        
       ],
       "features": [
         "Real-time STT and TTS",
@@ -56,7 +54,7 @@
         "Express",
         "MongoDB",
         "JWT",
-        "Tailwind CSS"
+        "CSS"
       ],
       "features": [
         "Save ideas, links, notes, and inspirations instantly",
@@ -95,67 +93,46 @@
     }
   ],
   "experience": [
-    {
-      "role": "Associate Software Developer (Intern)",
-      "company": "Bitcode Software Pvt Ltd, Bhilai",
-      "duration": "Nov 2025 – Present",
-      "description": "Working on full-stack development using Next.js, Prisma ORM, PostgreSQL, and modern backend architectures. Building production-grade REST APIs, reusable UI components, and real-world client-facing features."
-    },
+    
     {
       "role": "Process Executive Intern",
       "company": "Augtech Nextwealth, Bhilai",
-      "duration": "Aug 2025 – Sep 2025",
+      "duration": "Aug 2025 – Dec 2025",
       "description": "Worked on data annotation, LiDAR technology processing, and fundamentals of AI/ML data pipelines."
-    },
-    {
-      "role": "Full-Stack Developer (Personal Projects)",
-      "company": "Self-Initiated",
-      "duration": "Dec 2024 – Present",
-      "description": "Built multiple real-world applications including AI voice portfolio, course selling backend, and full-stack health consultation platform."
     }
+    
   ],
   "education": [
     {
       "degree": "BCA",
       "institution": "Shri Shankaracharya Mahavidyalaya",
       "duration": "2023 – 2026"
-    },
-    {
-      "degree": "Coding Community Member",
-      "institution": "100xDevs",
-      "duration": "2024 – Present"
     }
+  
   ],
   "achievements": [
     {
-      "title": "12th CBSE Board",
-      "description": "Scored 88.4% in PCM stream (2022)"
+      "title": "12th ICSE Board",
+      "description": "Scored 55% overall (2023)"
     },
     {
-      "title": "10th CBSE Board",
-      "description": "Scored 88% overall (2020)"
-    },
-    {
-      "title": "College Rank",
-      "description": "Secured 2nd rank in BCA First Year (2023–24)"
+      "title": "10th ICSE Board",
+      "description": "Scored 62% overall (2021)"
     }
+   
   ],
   "interests": [
     "Artificial Intelligence",
+    "AI GENERATIVE TOOLS",
     "Conversational Interfaces",
-    "Next.js & scalable architectures",
-    "Full-stack product development",
     "Startup product building",
     "Real-world problem solving"
   ],
   "contact": {
-    "email": "tanishk16012004@gmail.com",
-    "phone": "6260440241",
+    "email": "abhyadav2704@gmail.com",
+    "phone": "9109494819",
     "location": "Bhilai, Chhattisgarh, India",
     "github and linkedin": "Open the sidebar"
-  },
-  "girlfriend": {
-    "name": "kriti khare",
-    "age": 25
   }
+
 }
