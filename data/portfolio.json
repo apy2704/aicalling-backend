@@ -1,9 +1,9 @@
 {
   "bio": {
-    "name": "Abhay Pratap Yadav ",
-    "age": 21,
-    "role": "prompt engineer",
-    "summary": "Passionate  developer skilled in building scalable, real-world applications using modern web technologies. Currently expanding expertise in full-stack development, AI-powered interfaces, and production-grade backend systems.",
+    "name": "Abhay Pratap Yadav",
+    "age": 22,
+    "role": "Full Stack Developer & Freelancer",
+    "summary": "BCA Graduate (2026) from Shri Shankaracharya Mahavidyalaya, Bhilai. Full stack developer skilled in building complete web applications using AI-assisted development. Experienced in freelancing and delivering real client projects.",
     "hobbies": [
       "Playing fotball",
       "Coding real-world solutions",
@@ -12,13 +12,21 @@
   },
   "skills": {
     "languages": ["JavaScript", "TypeScript"],
-    "frontend": ["React", "Next.js" ,"HTML", "CSS"],
+    "frontend": ["React", "Next.js", "HTML", "CSS"],
     "backend": ["Node.js"],
-    "databases": ["MongoDB", "MySQL"],
-    "tools": ["Git", "REST APIs", "VS Code", "Razorpay API"],
+    "databases": ["MongoDB", "MySQL", "NeonDB"],
+    "tools": ["Git", "REST APIs", "VS Code", "Razorpay API", "Drizzle ORM", "Supabase"],
     "other": [
-      "AI integration (OpenAI API)",    
-      "Full-stack web application architecture"
+      "AI integration (OpenAI API)",
+      "Full-stack web application architecture",
+      "AI-assisted full stack development",
+      "Freelancing",
+      "Client project delivery",
+      "Product marketing strategies",
+      "Next.js",
+      "NeonDB",
+      "Drizzle ORM",
+      "Supabase"
     ]
   },
   "projects": [
@@ -30,7 +38,6 @@
         "OpenAI API",
         "Web Speech API",
         "JavaScript"
-        
       ],
       "features": [
         "Real-time STT and TTS",
@@ -42,6 +49,20 @@
         "Efficient token usage",
         "Real-time event-driven UI updates",
         "Handling browser speech API inconsistencies"
+      ]
+    },
+    {
+      "title": "Mobile Adda Bhilai",
+      "description": "Full stack second-hand mobile marketplace website for a real client in Bhilai. Features product listing, search, filters, WhatsApp enquiry, and a secure admin panel.",
+      "techStack": ["Next.js 16", "NeonDB", "Supabase Auth", "Cloudinary", "Tailwind CSS", "Drizzle ORM", "Vercel"],
+      "liveUrl": "https://www.mobileaddabhilai.com",
+      "features": [
+        "Product search and filters",
+        "Admin dashboard",
+        "Secure login with session timeout",
+        "Image upload with Cloudinary",
+        "WhatsApp enquiry integration",
+        "Rate limiting and security headers"
       ]
     },
     {
@@ -90,27 +111,51 @@
         "Admin panel with full patient history",
         "SEO-optimized SSR pages"
       ]
+    },
+    {
+      "title": "Dishcovery App",
+      "description": "A food discovery application built to help users find and explore dishes."
+    },
+    {
+      "title": "Budget Management System",
+      "description": "A system to help users track and manage their personal budget and expenses."
     }
   ],
   "experience": [
-    
+    {
+      "role": "Freelance Web Developer",
+      "company": "Self Employed",
+      "year": "2026",
+      "description": "Built and delivered a full stack second-hand mobile phone marketplace website for Mobile Adda Bhilai. Live at www.mobileaddabhilai.com. Built using Next.js 16, NeonDB, Supabase Auth, Cloudinary, Tailwind CSS, Drizzle ORM. Charged Rs. 8,000 as development fee. Total monthly cost for client is Rs. 0."
+    },
     {
       "role": "Process Executive Intern",
       "company": "Augtech Nextwealth, Bhilai",
       "duration": "Aug 2025 – Dec 2025",
       "description": "Worked on data annotation, LiDAR technology processing, and fundamentals of AI/ML data pipelines."
     }
-    
   ],
   "education": [
     {
-      "degree": "BCA",
+      "degree": "Bachelor of Computer Applications (BCA)",
       "institution": "Shri Shankaracharya Mahavidyalaya",
-      "duration": "2023 – 2026"
+      "year": "2023-2026",
+      "status": "Graduated 2026"
     }
-  
   ],
   "achievements": [
+    {
+      "title": "First Freelance Project",
+      "description": "Completed first paid freelance project — Mobile Adda Bhilai (Rs. 8,000)"
+    },
+    {
+      "title": "Zero-Cost Production Website",
+      "description": "Delivered a full production website with Rs. 0 monthly running cost for client"
+    },
+    {
+      "title": "BCA Graduate",
+      "description": "BCA Graduated 2026"
+    },
     {
       "title": "12th ICSE Board",
       "description": "Scored 55% overall (2023)"
@@ -119,7 +164,6 @@
       "title": "10th ICSE Board",
       "description": "Scored 62% overall (2021)"
     }
-   
   ],
   "interests": [
     "Artificial Intelligence",
@@ -130,9 +174,8 @@
   ],
   "contact": {
     "email": "abhyadav2704@gmail.com",
-    "phone": "9109494819",
+    "phone": "+91 9109494819",
     "location": "Bhilai, Chhattisgarh, India",
     "github and linkedin": "Open the sidebar"
   }
-
 }
